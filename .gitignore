@@ -1,0 +1,59 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+pip-log.txt
+.poetry/
+.poetry-cache/
+
+# Build / dist / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+.wheelhouse/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# Type checkers & linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.dmypy.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+
+# --- PyCharm / JetBrains ---
+.idea/
+
+# .idea/inspectionProfiles/
+# .idea/codeStyles/
+# .idea/runConfigurations/
+
+# Env/Secrets
+*.env
+*.env.*
+.envrc
